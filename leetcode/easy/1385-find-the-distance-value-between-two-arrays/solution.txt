@@ -1,0 +1,20 @@
+class Solution(object):
+    def findTheDistanceValue(self, arr1, arr2, d):
+        """
+        :type arr1: List[int]
+        :type arr2: List[int]
+        :type d: int
+        :rtype: int
+        """
+        mv = 10000
+        count = 0
+        for i in range(len(arr1)):
+            for j in range(len(arr2)):
+                k = abs(arr1[i] - arr2[j])
+                if k < mv:
+                    mv = k
+            if mv > d:
+                count += 1
+            mv = 10000
+                    
+        return count
