@@ -1,0 +1,22 @@
+{
+  "title": "Ugly Number",
+  "titleSlug": "ugly-number",
+  "frontendQuestionId": "263",
+  "leetcodeUrl": "https://leetcode.com/problems/ugly-number/",
+  "difficulty": "Easy",
+  "topics": [
+    "Math"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-01T10:43:33.844Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-01T10:43:35.834Z"
+}
