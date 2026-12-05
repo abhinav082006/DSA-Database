@@ -1,0 +1,19 @@
+class Solution(object):
+    def resultingString(self, s):
+        """
+        :type s: str
+        :rtype: str
+        """
+        stack = []
+        for x in s:
+            if not stack:
+                stack.append(x)
+            elif abs(ord(x) - ord(stack[-1])) == 1:
+                stack.pop()
+            elif x == "z" and stack[-1] =="a":
+                stack.pop()
+            elif x == "a" and stack[-1] == "z":
+                stack.pop()
+            else: 
+                stack.append(x)
+        return "
