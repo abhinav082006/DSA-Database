@@ -16,4 +16,5 @@ class Solution(object):
                 stack.pop()
             else: 
                 stack.append(x)
-        return "
+        return "".join(stack)
+
