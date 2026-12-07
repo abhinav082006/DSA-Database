@@ -1,0 +1,16 @@
+class Solution(object):
+    def minimumBuckets(self, hamsters):
+        """
+        :type hamsters: str
+        :rtype: int
+        """
+        count = 0
+        hamsters = list(hamsters)
+
+        for i in range(len(hamsters)):
+            if hamsters[i] == "H":
+                if (i > 0 and hamsters[i-1] == "B") or (i+1 < len(hamsters) and hamsters[i+1] == "B"):
+                    continue
+                if i + 1 < len(hamsters) and hamsters[i+1] == ".":
+                    count += 1
+                    h
