@@ -1,0 +1,23 @@
+{
+  "title": "Minimum Average Difference",
+  "titleSlug": "minimum-average-difference",
+  "frontendQuestionId": "2256",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-08T10:26:22.222Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "EXTERNAL",
+  "helpLabel": "Used external help",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-08T10:26:28.306Z"
+}
