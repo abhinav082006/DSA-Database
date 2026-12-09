@@ -1,0 +1,25 @@
+{
+  "title": "Match Substring After Replacement",
+  "titleSlug": "match-substring-after-replacement",
+  "frontendQuestionId": "2301",
+  "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "String Matching"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-09T08:49:22.631Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-09T08:49:25.066Z"
+}

@@ -1,0 +1,21 @@
+     :rtype: bool
+        """
+        mp = {}
+
+        for a, b in mappings:
+            if a not in mp:
+                mp[a] = []
+            mp[a].append(b)
+
+        for i in range(len(s) - len(sub) + 1):
+            count = 0
+
+            for j in range(len(sub)):
+                if s[i+j] == sub[j] or s[i+j] in mp.get(sub[j], []):
+                    count += 1
+                else:
+                    break
+
+            if count == len(sub):
+                return True
+        return False
