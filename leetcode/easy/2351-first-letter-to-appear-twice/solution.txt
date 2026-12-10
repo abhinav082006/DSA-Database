@@ -1,0 +1,20 @@
+class Solution(object):
+    def repeatedCharacter(self, s):
+        """
+        :type s: str
+        :rtype: str
+        """
+        mp = dict()
+        for x in s:
+            if x not in mp:
+                mp[x] = 1
+            else:
+                mp[x] += 1
+            if mp[x] == 2:
+                return x
+
+        
+
+
+        
+        

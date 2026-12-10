@@ -1,0 +1,25 @@
+{
+  "title": "First Letter to Appear Twice",
+  "titleSlug": "first-letter-to-appear-twice",
+  "frontendQuestionId": "2351",
+  "leetcodeUrl": "https://leetcode.com/problems/first-letter-to-appear-twice/",
+  "difficulty": "Easy",
+  "topics": [
+    "Hash Table",
+    "String",
+    "Bit Manipulation",
+    "Counting"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-10T10:29:58.312Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-10T10:30:09.037Z"
+}
