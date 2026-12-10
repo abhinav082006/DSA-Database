@@ -1,0 +1,19 @@
+class Solution(object):
+    def arrayChange(self, nums, operations):
+        """
+        :type nums: List[int]
+        :type operations: List[List[int]]
+        :rtype: List[int]
+        """
+        mp = {}
+
+        for i in range(len(nums)):
+            mp[nums[i]] = i
+
+        for x, y in operations:
+            k = mp[x]
+            nums[k] = y
+            mp[y] = k
+            del mp[x]
+
+        return nums
