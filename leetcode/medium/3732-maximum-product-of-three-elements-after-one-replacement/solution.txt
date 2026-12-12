@@ -1,0 +1,19 @@
+import math
+class Solution:
+    def maxProduct(self, nums: List[int]) -> int:
+        if len(nums) < 3:
+            return 
+        nums = [abs(x) for x in nums]
+        k = nums.index(min(nums))
+        nums[k] = 10**5
+        if len(nums) == 3:
+            ans = math.prod(nums)
+            return ans
+        else:
+            count = 1
+            ans = 1
+            while count<=3:
+                ans *= max(nums)
+                nums.remove(max(nums))
+                count += 1
+            return ans
