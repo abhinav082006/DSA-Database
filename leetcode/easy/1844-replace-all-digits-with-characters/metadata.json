@@ -1,0 +1,22 @@
+{
+  "title": "Replace All Digits with Characters",
+  "titleSlug": "replace-all-digits-with-characters",
+  "frontendQuestionId": "1844",
+  "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+  "difficulty": "Easy",
+  "topics": [
+    "String"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-13T11:36:04.717Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-13T11:36:06.545Z"
+}
