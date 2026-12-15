@@ -1,0 +1,15 @@
+):
+            for j in range(len(land[0])):
+                if land[i][j] == 1:
+                    r = i
+                    c = j
+                    while r < len(land) and land[r][j] == 1:
+                        r += 1
+                    while c < len(land[0]) and land[i][c]:
+                        c += 1
+        
+                    arr.append([i,j,r-1,c-1])
+                    for x in range(i, r):
+                        for y in range(j, c):
+                            land[x][y] = 0
+        return arr

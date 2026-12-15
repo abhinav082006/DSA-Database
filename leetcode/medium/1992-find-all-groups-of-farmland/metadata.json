@@ -1,0 +1,25 @@
+{
+  "title": "Find All Groups of Farmland",
+  "titleSlug": "find-all-groups-of-farmland",
+  "frontendQuestionId": "1992",
+  "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-15T09:46:48.570Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "EXTERNAL",
+  "helpLabel": "Used external help",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-15T09:46:50.976Z"
+}
