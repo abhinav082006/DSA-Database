@@ -1,0 +1,23 @@
+{
+  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+  "titleSlug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+  "frontendQuestionId": "3738",
+  "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-16T10:43:08.519Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-16T10:43:10.383Z"
+}
