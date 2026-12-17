@@ -1,0 +1,2 @@
+n check(left.left,right.right) and check(left.right , right.left)
+        return check(root.left,root.right) if root else True

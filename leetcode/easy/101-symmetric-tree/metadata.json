@@ -1,0 +1,25 @@
+{
+  "title": "Symmetric Tree",
+  "titleSlug": "symmetric-tree",
+  "frontendQuestionId": "101",
+  "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-17T06:13:50.097Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "EXTERNAL",
+  "helpLabel": "Used external help",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-17T06:13:57.550Z"
+}
