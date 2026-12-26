@@ -1,0 +1,25 @@
+{
+  "title": "Toggle Light Bulbs",
+  "titleSlug": "toggle-light-bulbs",
+  "frontendQuestionId": "3842",
+  "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Simulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-26T07:03:47.547Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-26T07:03:55.370Z"
+}

@@ -1,0 +1,15 @@
+class Solution:
+    def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
+        d = dict()
+        ans = []
+        for x in bulbs:
+            if x not in d:
+                d[x] = 1
+            elif d[x] == 1:
+                d[x] = 0
+            elif d[x] == 0:
+                d[x] = 1
+        for i in d:
+            if d[i] == 1:
+                ans.append(i)
+        return sorted(ans)
