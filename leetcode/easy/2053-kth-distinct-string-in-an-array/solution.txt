@@ -1,0 +1,10 @@
+class Solution:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
+        lis = []
+        for x in arr:
+            if arr.count(x) == 1:
+                lis.append(x)
+        if len(lis) < k:
+            return ""
+        ans = lis[k-1]
+        return ans

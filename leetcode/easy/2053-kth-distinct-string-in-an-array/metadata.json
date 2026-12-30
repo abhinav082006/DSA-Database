@@ -1,0 +1,25 @@
+{
+  "title": "Kth Distinct String in an Array",
+  "titleSlug": "kth-distinct-string-in-an-array",
+  "frontendQuestionId": "2053",
+  "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-30T14:47:58.512Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-30T14:48:00.290Z"
+}
