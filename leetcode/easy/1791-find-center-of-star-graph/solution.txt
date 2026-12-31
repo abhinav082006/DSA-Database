@@ -1,0 +1,16 @@
+class Solution:
+    def findCenter(self, edges: list[list[int]]) -> int:
+        ar = []
+        for x in edges:
+            ar.append(x[0])
+            ar.append(x[1])
+        for m in ar:
+            if ar.count(m) > 1:
+                return m
+            
+    
+
+        
+            
+
+    
