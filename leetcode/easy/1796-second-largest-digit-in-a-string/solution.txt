@@ -1,0 +1,15 @@
+class Solution:
+    def secondHighest(self, s: str) -> int:
+        arr = []
+        for c in s:
+            if c.isdigit():
+                if int(c) not in arr:
+                    arr.append(int(c))
+        arr = sorted(arr,reverse = True)
+        if len(arr) >= 2:
+            return arr[1]
+        else:
+            return -1
+
+        
+      
